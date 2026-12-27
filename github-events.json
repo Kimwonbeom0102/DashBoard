@@ -1,6 +1,26 @@
 [
   {
-    "id": "e768b13f86db6b143834fbc86a73aab5f0f73b78",
+    "id": "77f957912ee7be0ad9b41eee20461c575e5c78f1",
+    "type": "PushEvent",
+    "repo": {
+      "name": "Kimwonbeom0102/moim-game",
+      "url": "https://github.com/Kimwonbeom0102/moim-game"
+    },
+    "payload": {
+      "commits": [
+        {
+          "sha": "77f9579",
+          "message": "커플 밸런스를 순한 맛과 매운 맛으로 나눔"
+        }
+      ]
+    },
+    "created_at": "2026-12-27T08:36:02Z",
+    "actor": {
+      "login": "Kimwonbeom0102"
+    }
+  },
+  {
+    "id": "bf0b5cdce99b94150b036aa4741d3c9bfbabd650",
     "type": "PushEvent",
     "repo": {
       "name": "Kimwonbeom0102/DashBoard",
@@ -9,12 +29,12 @@
     "payload": {
       "commits": [
         {
-          "sha": "e768b13",
+          "sha": "bf0b5cd",
           "message": "chore: update github commits [skip ci]"
         }
       ]
     },
-    "created_at": "2026-12-26T21:50:53Z",
+    "created_at": "2026-12-27T01:30:19Z",
     "actor": {
       "login": "Kimwonbeom0102"
     }
@@ -375,26 +395,6 @@
       ]
     },
     "created_at": "2025-10-28T16:21:25Z",
-    "actor": {
-      "login": "Kimwonbeom0102"
-    }
-  },
-  {
-    "id": "b519180c28addbaeb086f79ee3f3b40671a4834e",
-    "type": "PushEvent",
-    "repo": {
-      "name": "Kimwonbeom0102/my-first-web-site",
-      "url": "https://github.com/Kimwonbeom0102/my-first-web-site"
-    },
-    "payload": {
-      "commits": [
-        {
-          "sha": "b519180",
-          "message": "기능 업데이트"
-        }
-      ]
-    },
-    "created_at": "2025-07-09T09:12:08Z",
     "actor": {
       "login": "Kimwonbeom0102"
     }
