@@ -1,26 +1,6 @@
 [
   {
-    "id": "ed4b4cbc0043b49db5f845ce8d1ff483359d546b",
-    "type": "PushEvent",
-    "repo": {
-      "name": "Kimwonbeom0102/matchum-quiz",
-      "url": "https://github.com/Kimwonbeom0102/matchum-quiz"
-    },
-    "payload": {
-      "commits": [
-        {
-          "sha": "ed4b4cb",
-          "message": "진행 문서에 GitHub 저장소 주소 추가"
-        }
-      ]
-    },
-    "created_at": "2026-12-31T18:19:24Z",
-    "actor": {
-      "login": "Kimwonbeom0102"
-    }
-  },
-  {
-    "id": "648c613d5e36cca47267c1ceef590188fed5891c",
+    "id": "540f4d6edf47eac17d536bc847fe4f844b6b0126",
     "type": "PushEvent",
     "repo": {
       "name": "Kimwonbeom0102/moim-game",
@@ -29,18 +9,38 @@
     "payload": {
       "commits": [
         {
-          "sha": "648c613",
-          "message": "스피드 퀴즈 추가"
+          "sha": "540f4d6",
+          "message": "그림 라이어 추가"
         }
       ]
     },
-    "created_at": "2026-12-31T17:57:48Z",
+    "created_at": "2027-01-01T00:30:34Z",
     "actor": {
       "login": "Kimwonbeom0102"
     }
   },
   {
-    "id": "3a482e727d820ce7227605cf4230b4c3eba4a2b9",
+    "id": "8ac38fb7376e4cb5d5e17ddc7e6131504265687c",
+    "type": "PushEvent",
+    "repo": {
+      "name": "Kimwonbeom0102/matchum-quiz",
+      "url": "https://github.com/Kimwonbeom0102/matchum-quiz"
+    },
+    "payload": {
+      "commits": [
+        {
+          "sha": "8ac38fb",
+          "message": "진행 문서에 게시 상태 반영"
+        }
+      ]
+    },
+    "created_at": "2027-01-01T00:19:59Z",
+    "actor": {
+      "login": "Kimwonbeom0102"
+    }
+  },
+  {
+    "id": "014517fe0d0c9da6e823c14cf1a66754a61167b7",
     "type": "PushEvent",
     "repo": {
       "name": "Kimwonbeom0102/DashBoard",
@@ -49,12 +49,12 @@
     "payload": {
       "commits": [
         {
-          "sha": "3a482e7",
+          "sha": "014517f",
           "message": "chore: update github commits [skip ci]"
         }
       ]
     },
-    "created_at": "2026-12-31T10:57:24Z",
+    "created_at": "2026-12-31T18:46:34Z",
     "actor": {
       "login": "Kimwonbeom0102"
     }
