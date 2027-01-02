@@ -1,26 +1,6 @@
 [
   {
-    "id": "6547bf4b59b59c5e3b207c098e6a8f4f0d72e974",
-    "type": "PushEvent",
-    "repo": {
-      "name": "Kimwonbeom0102/DashBoard",
-      "url": "https://github.com/Kimwonbeom0102/DashBoard"
-    },
-    "payload": {
-      "commits": [
-        {
-          "sha": "6547bf4",
-          "message": "chore: update github commits [skip ci]"
-        }
-      ]
-    },
-    "created_at": "2027-01-01T17:26:08Z",
-    "actor": {
-      "login": "Kimwonbeom0102"
-    }
-  },
-  {
-    "id": "540f4d6edf47eac17d536bc847fe4f844b6b0126",
+    "id": "8815187f825a46c419ff8f930eb58b3f089b9688",
     "type": "PushEvent",
     "repo": {
       "name": "Kimwonbeom0102/moim-game",
@@ -29,12 +9,32 @@
     "payload": {
       "commits": [
         {
-          "sha": "540f4d6",
-          "message": "그림 라이어 추가"
+          "sha": "8815187",
+          "message": "스피드 퀴즈와 그림 라이어의 설정 바꾸기 버튼 수정"
         }
       ]
     },
-    "created_at": "2027-01-01T00:30:34Z",
+    "created_at": "2027-01-02T06:17:26Z",
+    "actor": {
+      "login": "Kimwonbeom0102"
+    }
+  },
+  {
+    "id": "f676131bbb75834c0050f55b1500c358442fe19a",
+    "type": "PushEvent",
+    "repo": {
+      "name": "Kimwonbeom0102/DashBoard",
+      "url": "https://github.com/Kimwonbeom0102/DashBoard"
+    },
+    "payload": {
+      "commits": [
+        {
+          "sha": "f676131",
+          "message": "chore: update github commits [skip ci]"
+        }
+      ]
+    },
+    "created_at": "2027-01-01T23:39:09Z",
     "actor": {
       "login": "Kimwonbeom0102"
     }
